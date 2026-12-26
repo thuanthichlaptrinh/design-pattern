@@ -1,6 +1,6 @@
 # 1. Strategy
 
-[Về lộ trình](../README.md) · [Bản lý thuyết đầy đủ](../docs/01-pattern-co-ban.md#1-strategy)
+[Về lộ trình](../README.md) · [Bản lý thuyết đầy đủ](../docs/01-strategy.md)
 
 > Tách mỗi cách làm thành một object riêng, để thay đổi qua lại mà không sửa nơi sử dụng.
 

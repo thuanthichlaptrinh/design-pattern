@@ -1,6 +1,6 @@
 # Giai đoạn 4: Tổng hợp
 
-[Về lộ trình](../README.md) · Trước: [Giai đoạn 3](03-pattern-nang-cao.md)
+[Lộ trình](../README.md) · ← [23. Interpreter](23-interpreter.md)
 
 ## 1. Chọn pattern theo vấn đề
 
@@ -8,29 +8,29 @@ Bắt đầu từ vấn đề, đừng bắt đầu từ pattern.
 
 | Bạn đang gặp | Xem xét |
 |---|---|
-| `if/else` chọn thuật toán hoặc công thức | Strategy |
-| `if/else` theo trạng thái lặp lại ở nhiều method | State |
-| Một sự kiện, nhiều nơi cần phản ứng | Observer |
-| Constructor quá nhiều tham số, nhiều cái tùy chọn | Builder |
-| Khung xử lý chung, nhưng loại object cần tạo do class con quyết định | Factory Method |
-| Phải tạo nhiều object cùng một "bộ" khớp nhau | Abstract Factory |
-| Tạo mới tốn kém, trong khi đã có object gần giống | Prototype |
-| Thêm tính năng theo nhiều tổ hợp mà không sửa class gốc | Decorator |
-| Thư viện ngoài có interface không khớp | Adapter |
-| Phải gọi nhiều class phức tạp để làm một việc | Facade |
-| Cần cache, phân quyền hoặc tải chậm trước object thật | Proxy |
-| Dữ liệu dạng cây, muốn xử lý nhánh và lá như nhau | Composite |
-| Hai chiều thay đổi độc lập làm số class nhân lên | Bridge |
-| Rất nhiều object giống nhau chiếm bộ nhớ | Flyweight |
-| Các class con có cùng quy trình, khác vài bước | Template Method |
-| Cần undo, hàng đợi hoặc lịch sử thao tác | Command |
-| Cần lưu và khôi phục trạng thái object | Memento |
-| Yêu cầu đi qua nhiều bước kiểm tra, bước nào cũng có thể dừng | Chain of Responsibility |
-| Nhiều object gọi chéo nhau rối rắm | Mediator |
-| Duyệt dữ liệu mà không lộ cấu trúc bên trong | Iterator |
-| Hay thêm thao tác mới trên một họ class ổn định | Visitor |
-| Cần đánh giá quy tắc hoặc biểu thức đơn giản | Interpreter |
-| Thật sự chỉ được có một instance | Singleton, hoặc tốt hơn là tạo một lần rồi inject |
+| `if/else` chọn thuật toán hoặc công thức | [Strategy](01-strategy.md) |
+| `if/else` theo trạng thái lặp lại ở nhiều method | [State](09-state.md) |
+| Một sự kiện, nhiều nơi cần phản ứng | [Observer](02-observer.md) |
+| Constructor quá nhiều tham số, nhiều cái tùy chọn | [Builder](04-builder.md) |
+| Khung xử lý chung, nhưng loại object cần tạo do class con quyết định | [Factory Method](03-factory-method.md) |
+| Phải tạo nhiều object cùng một "bộ" khớp nhau | [Abstract Factory](16-abstract-factory.md) |
+| Tạo mới tốn kém, trong khi đã có object gần giống | [Prototype](20-prototype.md) |
+| Thêm tính năng theo nhiều tổ hợp mà không sửa class gốc | [Decorator](05-decorator.md) |
+| Thư viện ngoài có interface không khớp | [Adapter](06-adapter.md) |
+| Phải gọi nhiều class phức tạp để làm một việc | [Facade](11-facade.md) |
+| Cần cache, phân quyền hoặc tải chậm trước object thật | [Proxy](12-proxy.md) |
+| Dữ liệu dạng cây, muốn xử lý nhánh và lá như nhau | [Composite](13-composite.md) |
+| Hai chiều thay đổi độc lập làm số class nhân lên | [Bridge](17-bridge.md) |
+| Rất nhiều object giống nhau chiếm bộ nhớ | [Flyweight](21-flyweight.md) |
+| Các class con có cùng quy trình, khác vài bước | [Template Method](08-template-method.md) |
+| Cần undo, hàng đợi hoặc lịch sử thao tác | [Command](10-command.md) |
+| Cần lưu và khôi phục trạng thái object | [Memento](19-memento.md) |
+| Yêu cầu đi qua nhiều bước kiểm tra, bước nào cũng có thể dừng | [Chain of Responsibility](14-chain-of-responsibility.md) |
+| Nhiều object gọi chéo nhau rối rắm | [Mediator](18-mediator.md) |
+| Duyệt dữ liệu mà không lộ cấu trúc bên trong | [Iterator](15-iterator.md) |
+| Hay thêm thao tác mới trên một họ class ổn định | [Visitor](22-visitor.md) |
+| Cần đánh giá quy tắc hoặc biểu thức đơn giản | [Interpreter](23-interpreter.md) |
+| Thật sự chỉ được có một instance | [Singleton](07-singleton.md), hoặc tốt hơn là tạo một lần rồi inject |
 
 ## 2. Các cặp dễ nhầm
 

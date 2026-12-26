@@ -1,6 +1,6 @@
 # Giai đoạn 0: Nền tảng
 
-[Về lộ trình](../README.md) · Tiếp theo: [Giai đoạn 1](01-pattern-co-ban.md)
+[Lộ trình](../README.md) · [1. Strategy](01-strategy.md) →
 
 ## 1. Design pattern là gì
 
