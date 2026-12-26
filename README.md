@@ -49,7 +49,7 @@ Với mỗi pattern, hãy để ý xem nó tách phần hay thay đổi nào ra 
 
 - [ ] [1. Strategy](docs/01-strategy.md): thay đổi thuật toán ([thực hành](p01_strategy/README.md))
 - [ ] [2. Observer](docs/02-observer.md): báo cho nhiều nơi khi có sự kiện ([thực hành](p02_observer/README.md))
-- [ ] [3. Factory Method](docs/03-factory-method.md): để class con quyết định tạo gì
+- [ ] [3. Factory Method](docs/03-factory-method.md): để class con quyết định tạo gì ([thực hành](p03_factory_method/README.md))
 - [ ] [4. Builder](docs/04-builder.md): tạo object nhiều tham số
 - [ ] [5. Decorator](docs/05-decorator.md): bọc thêm tính năng
 - [ ] [6. Adapter](docs/06-adapter.md): nối hai interface không khớp

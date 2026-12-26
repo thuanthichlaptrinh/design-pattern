@@ -4,6 +4,8 @@
 
 **Class cha định nghĩa quy trình và một method tạo object, class con quyết định tạo object cụ thể nào.**
 
+**Có bài thực hành:** [p03_factory_method](../p03_factory_method/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Ba thứ cùng có chữ "factory"](#ba-thứ-cùng-có-chữ-factory) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề

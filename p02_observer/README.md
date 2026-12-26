@@ -1,6 +1,6 @@
 # 2. Observer
 
-[Về lộ trình](../README.md) · [Bản lý thuyết đầy đủ](../docs/02-observer.md) · Bài trước: [Strategy](../p01_strategy/README.md)
+[Về lộ trình](../README.md) · [Bản lý thuyết đầy đủ](../docs/02-observer.md) · Bài trước: [Strategy](../p01_strategy/README.md) · Bài tiếp theo: [Factory Method](../p03_factory_method/README.md)
 
 > Khi có sự kiện, mọi người đã đăng ký đều được báo, còn bên phát không cần biết họ là ai.
 
