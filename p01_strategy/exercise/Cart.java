@@ -1,5 +1,7 @@
 package p01_strategy.exercise;
 
+import java.util.Map;
+
 // Bạn chỉ cần sửa file này. Đề bài nằm trong README.md của thư mục cha.
 // Làm xong phần nào thì chạy Check.java phần đó.
 
@@ -19,7 +21,8 @@ class Cart {
 
     /** Số tiền phải trả sau khi giảm giá, không bao giờ âm. */
     long total() {
-        throw new UnsupportedOperationException("TODO 4");
+        // Chặn số âm ở đây để đúng với mọi cách giảm giá, kể cả cách viết sau này
+        return Math.max(0, discount.apply(price));
     }
 }
 
@@ -31,7 +34,7 @@ interface DiscountStrategy {
 /** Không giảm giá. */
 class NoDiscount implements DiscountStrategy {
     public long apply(long price) {
-        throw new UnsupportedOperationException("TODO 1");
+        return price;
     }
 }
 
@@ -44,7 +47,7 @@ class PercentDiscount implements DiscountStrategy {
     }
 
     public long apply(long price) {
-        throw new UnsupportedOperationException("TODO 2");
+        return price - price * percent / 100;
     }
 }
 
@@ -57,13 +60,17 @@ class FixedDiscount implements DiscountStrategy {
     }
 
     public long apply(long price) {
-        throw new UnsupportedOperationException("TODO 3");
+        return price - amount;
     }
 }
 
 /** Chọn cách giảm giá theo mã người dùng nhập. */
 class DiscountCodes {
+    private static final Map<String, DiscountStrategy> CODES = Map.of(
+            "SALE10", new PercentDiscount(10),
+            "GIAM50K", new FixedDiscount(50_000));
+
     static DiscountStrategy find(String code) {
-        throw new UnsupportedOperationException("TODO 5");
+        return CODES.getOrDefault(code, new NoDiscount());
     }
 }
