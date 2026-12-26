@@ -4,6 +4,8 @@
 
 **Khi một object có sự kiện, mọi object đã đăng ký đều được báo mà bên phát không cần biết họ là ai.**
 
+**Có bài thực hành:** [p02_observer](../p02_observer/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề

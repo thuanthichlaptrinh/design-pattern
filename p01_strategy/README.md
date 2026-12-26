@@ -1,6 +1,6 @@
 # 1. Strategy
 
-[Về lộ trình](../README.md) · [Bản lý thuyết đầy đủ](../docs/01-strategy.md)
+[Về lộ trình](../README.md) · [Bản lý thuyết đầy đủ](../docs/01-strategy.md) · Bài tiếp theo: [Observer](../p02_observer/README.md)
 
 > Tách mỗi cách làm thành một object riêng, để thay đổi qua lại mà không sửa nơi sử dụng.
 

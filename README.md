@@ -48,7 +48,7 @@ Nhịp gợi ý: mỗi buổi một mục. Với 3 buổi mỗi tuần, toàn b�
 Với mỗi pattern, hãy để ý xem nó tách phần hay thay đổi nào ra khỏi phần ổn định.
 
 - [ ] [1. Strategy](docs/01-strategy.md): thay đổi thuật toán ([thực hành](p01_strategy/README.md))
-- [ ] [2. Observer](docs/02-observer.md): báo cho nhiều nơi khi có sự kiện
+- [ ] [2. Observer](docs/02-observer.md): báo cho nhiều nơi khi có sự kiện ([thực hành](p02_observer/README.md))
 - [ ] [3. Factory Method](docs/03-factory-method.md): để class con quyết định tạo gì
 - [ ] [4. Builder](docs/04-builder.md): tạo object nhiều tham số
 - [ ] [5. Decorator](docs/05-decorator.md): bọc thêm tính năng
