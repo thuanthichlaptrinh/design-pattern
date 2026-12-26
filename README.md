@@ -6,6 +6,9 @@ Tài liệu gồm phần nền tảng, 23 pattern của GoF (Gang of Four) xếp
 
 - Cú pháp Java cơ bản: class, constructor, collection, exception.
 - Lambda và functional interface ở mức đọc hiểu được.
+- `record`: cách viết ngắn gọn một class chỉ chứa dữ liệu không đổi.
+- Stream cơ bản: `map`, `filter`, `sum`, `forEach`.
+- Đa luồng cơ bản: `Thread`, `synchronized`. Chỉ cần khi học tới Singleton.
 
 Chưa cần biết Spring. Các ghi chú về Spring chỉ để bạn nhận ra pattern khi gặp.
 
@@ -23,7 +26,7 @@ Nhịp gợi ý: mỗi buổi một mục. Với 3 buổi mỗi tuần, toàn b�
 
 ### Giai đoạn 1: Pattern dùng hằng ngày ([tài liệu](docs/01-pattern-co-ban.md))
 
-- [ ] [1. Strategy](docs/01-pattern-co-ban.md#1-strategy): thay đổi thuật toán
+- [ ] [1. Strategy](docs/01-pattern-co-ban.md#1-strategy): thay đổi thuật toán ([bài thực hành](p01_strategy/README.md))
 - [ ] [2. Observer](docs/01-pattern-co-ban.md#2-observer): báo cho nhiều nơi khi có sự kiện
 - [ ] [3. Factory Method](docs/01-pattern-co-ban.md#3-factory-method): để class con quyết định tạo gì
 - [ ] [4. Builder](docs/01-pattern-co-ban.md#4-builder): tạo object nhiều tham số
