@@ -4,6 +4,8 @@
 
 **Tạo ra cả một họ object đi cùng nhau, đảm bảo chúng khớp với nhau.**
 
+**Có bài thực hành:** [p16_abstract_factory](../p16_abstract_factory/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
