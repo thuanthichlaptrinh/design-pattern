@@ -4,6 +4,8 @@
 
 **Chuyển interface của một class có sẵn thành interface mà code của bạn đang cần.**
 
+**Có bài thực hành:** [p06_adapter](../p06_adapter/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
