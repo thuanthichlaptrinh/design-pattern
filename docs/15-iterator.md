@@ -4,6 +4,8 @@
 
 **Duyệt lần lượt các phần tử mà không cần biết chúng được lưu trữ ra sao.**
 
+**Có bài thực hành:** [p15_iterator](../p15_iterator/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
