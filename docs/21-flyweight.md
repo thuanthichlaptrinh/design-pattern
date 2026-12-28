@@ -4,6 +4,8 @@
 
 **Dùng chung phần dữ liệu giống nhau giữa rất nhiều object để tiết kiệm bộ nhớ.**
 
+**Có bài thực hành:** [p21_flyweight](../p21_flyweight/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
