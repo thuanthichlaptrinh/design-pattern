@@ -4,6 +4,8 @@
 
 **Cho yêu cầu đi qua một chuỗi bộ xử lý, mỗi bộ quyết định xử lý, chặn lại hay chuyển tiếp.**
 
+**Có bài thực hành:** [p14_chain_of_responsibility](../p14_chain_of_responsibility/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
