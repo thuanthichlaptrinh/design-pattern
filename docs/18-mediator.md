@@ -4,6 +4,8 @@
 
 **Cho các object giao tiếp qua một object trung gian, thay vì tham chiếu trực tiếp lẫn nhau.**
 
+**Có bài thực hành:** [p18_mediator](../p18_mediator/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
