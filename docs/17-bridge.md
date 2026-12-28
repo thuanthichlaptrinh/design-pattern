@@ -4,6 +4,8 @@
 
 **Tách một khái niệm có hai chiều thay đổi thành hai hệ class độc lập, nối với nhau bằng composition.**
 
+**Có bài thực hành:** [p17_bridge](../p17_bridge/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
