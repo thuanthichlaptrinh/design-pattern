@@ -4,6 +4,8 @@
 
 **Object đổi hành vi khi trạng thái bên trong thay đổi, nhờ giao việc cho một object trạng thái.**
 
+**Có bài thực hành:** [p09_state](../p09_state/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
