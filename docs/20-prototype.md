@@ -4,6 +4,8 @@
 
 **Tạo object mới bằng cách sao chép một object có sẵn, thay vì dựng lại từ đầu.**
 
+**Có bài thực hành:** [p20_prototype](../p20_prototype/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Vì sao nên tránh `clone()`](#vì-sao-nên-tránh-clone) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
