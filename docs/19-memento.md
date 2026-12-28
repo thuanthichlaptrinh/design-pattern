@@ -4,6 +4,8 @@
 
 **Lưu lại trạng thái của một object để khôi phục sau này, mà không làm lộ chi tiết bên trong nó.**
 
+**Có bài thực hành:** [p19_memento](../p19_memento/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
