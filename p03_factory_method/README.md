@@ -1,6 +1,6 @@
 # 3. Factory Method
 
-[Về lộ trình](../README.md) · [Bản lý thuyết đầy đủ](../docs/03-factory-method.md) · Bài trước: [Observer](../p02_observer/README.md)
+[Về lộ trình](../README.md) · [Bản lý thuyết đầy đủ](../docs/03-factory-method.md) · Bài trước: [Observer](../p02_observer/README.md) · Bài tiếp theo: [Builder](../p04_builder/README.md)
 
 > Class cha giữ quy trình chung, class con quyết định tạo object nào.
 

@@ -4,6 +4,8 @@
 
 **Tạo một object phức tạp theo từng bước dễ đọc, rồi kiểm tra và trả về object hoàn chỉnh ở bước cuối.**
 
+**Có bài thực hành:** [p04_builder](../p04_builder/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
