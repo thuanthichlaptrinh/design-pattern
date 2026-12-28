@@ -4,6 +4,8 @@
 
 **Class cha cố định thứ tự các bước, class con điền chi tiết cho từng bước.**
 
+**Có bài thực hành:** [p08_template_method](../p08_template_method/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
