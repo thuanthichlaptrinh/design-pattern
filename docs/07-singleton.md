@@ -4,6 +4,8 @@
 
 **Bảo đảm một class chỉ có một instance và cung cấp một điểm truy cập tới nó.**
 
+**Có bài thực hành:** [p07_singleton](../p07_singleton/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
