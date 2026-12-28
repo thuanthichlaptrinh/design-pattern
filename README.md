@@ -50,36 +50,36 @@ Với mỗi pattern, hãy để ý xem nó tách phần hay thay đổi nào ra 
 - [ ] [1. Strategy](docs/01-strategy.md): thay đổi thuật toán ([thực hành](p01_strategy/README.md))
 - [ ] [2. Observer](docs/02-observer.md): báo cho nhiều nơi khi có sự kiện ([thực hành](p02_observer/README.md))
 - [ ] [3. Factory Method](docs/03-factory-method.md): để class con quyết định tạo gì ([thực hành](p03_factory_method/README.md))
-- [ ] [4. Builder](docs/04-builder.md): tạo object nhiều tham số
-- [ ] [5. Decorator](docs/05-decorator.md): bọc thêm tính năng
-- [ ] [6. Adapter](docs/06-adapter.md): nối hai interface không khớp
-- [ ] [7. Singleton](docs/07-singleton.md): chỉ một instance
+- [ ] [4. Builder](docs/04-builder.md): tạo object nhiều tham số ([thực hành](p04_builder/README.md))
+- [ ] [5. Decorator](docs/05-decorator.md): bọc thêm tính năng ([thực hành](p05_decorator/README.md))
+- [ ] [6. Adapter](docs/06-adapter.md): nối hai interface không khớp ([thực hành](p06_adapter/README.md))
+- [ ] [7. Singleton](docs/07-singleton.md): chỉ một instance ([thực hành](p07_singleton/README.md))
 
 **Đạt khi:** tự viết lại được từng pattern mà không nhìn tài liệu, và nêu được một trường hợp không nên dùng nó.
 
 ### Giai đoạn 2: Pattern thường gặp ([câu hỏi ôn tập](docs/on-tap.md#giai-đoạn-2))
 
-- [ ] [8. Template Method](docs/08-template-method.md): cố định các bước, thay chi tiết
-- [ ] [9. State](docs/09-state.md): hành vi đổi theo trạng thái
-- [ ] [10. Command](docs/10-command.md): biến hành động thành object
-- [ ] [11. Facade](docs/11-facade.md): một cửa vào đơn giản
-- [ ] [12. Proxy](docs/12-proxy.md): kiểm soát truy cập
-- [ ] [13. Composite](docs/13-composite.md): cấu trúc cây
-- [ ] [14. Chain of Responsibility](docs/14-chain-of-responsibility.md): chuỗi xử lý
-- [ ] [15. Iterator](docs/15-iterator.md): duyệt tuần tự
-- [ ] [16. Abstract Factory](docs/16-abstract-factory.md): tạo cả họ object
+- [ ] [8. Template Method](docs/08-template-method.md): cố định các bước, thay chi tiết ([thực hành](p08_template_method/README.md))
+- [ ] [9. State](docs/09-state.md): hành vi đổi theo trạng thái ([thực hành](p09_state/README.md))
+- [ ] [10. Command](docs/10-command.md): biến hành động thành object ([thực hành](p10_command/README.md))
+- [ ] [11. Facade](docs/11-facade.md): một cửa vào đơn giản ([thực hành](p11_facade/README.md))
+- [ ] [12. Proxy](docs/12-proxy.md): kiểm soát truy cập ([thực hành](p12_proxy/README.md))
+- [ ] [13. Composite](docs/13-composite.md): cấu trúc cây ([thực hành](p13_composite/README.md))
+- [ ] [14. Chain of Responsibility](docs/14-chain-of-responsibility.md): chuỗi xử lý ([thực hành](p14_chain_of_responsibility/README.md))
+- [ ] [15. Iterator](docs/15-iterator.md): duyệt tuần tự ([thực hành](p15_iterator/README.md))
+- [ ] [16. Abstract Factory](docs/16-abstract-factory.md): tạo cả họ object ([thực hành](p16_abstract_factory/README.md))
 
 **Đạt khi:** phân biệt được Strategy với State, và Decorator với Proxy với Adapter.
 
 ### Giai đoạn 3: Pattern ít gặp hơn ([câu hỏi ôn tập](docs/on-tap.md#giai-đoạn-3))
 
-- [ ] [17. Bridge](docs/17-bridge.md): tách hai chiều thay đổi
-- [ ] [18. Mediator](docs/18-mediator.md): giao tiếp qua trung gian
-- [ ] [19. Memento](docs/19-memento.md): lưu và khôi phục trạng thái
-- [ ] [20. Prototype](docs/20-prototype.md): tạo object bằng cách sao chép
-- [ ] [21. Flyweight](docs/21-flyweight.md): dùng chung dữ liệu để tiết kiệm bộ nhớ
-- [ ] [22. Visitor](docs/22-visitor.md): thêm thao tác mới cho một họ class
-- [ ] [23. Interpreter](docs/23-interpreter.md): diễn giải ngôn ngữ nhỏ
+- [ ] [17. Bridge](docs/17-bridge.md): tách hai chiều thay đổi ([thực hành](p17_bridge/README.md))
+- [ ] [18. Mediator](docs/18-mediator.md): giao tiếp qua trung gian ([thực hành](p18_mediator/README.md))
+- [ ] [19. Memento](docs/19-memento.md): lưu và khôi phục trạng thái ([thực hành](p19_memento/README.md))
+- [ ] [20. Prototype](docs/20-prototype.md): tạo object bằng cách sao chép ([thực hành](p20_prototype/README.md))
+- [ ] [21. Flyweight](docs/21-flyweight.md): dùng chung dữ liệu để tiết kiệm bộ nhớ ([thực hành](p21_flyweight/README.md))
+- [ ] [22. Visitor](docs/22-visitor.md): thêm thao tác mới cho một họ class ([thực hành](p22_visitor/README.md))
+- [ ] [23. Interpreter](docs/23-interpreter.md): diễn giải ngôn ngữ nhỏ ([thực hành](p23_interpreter/README.md))
 
 **Đạt khi:** hiểu ý tưởng và nhận ra được pattern trong code người khác. Không cần thuộc lòng.
 
