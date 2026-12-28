@@ -4,6 +4,8 @@
 
 **Xếp các object thành cây, và xử lý một phần tử đơn lẻ hay cả nhóm theo cùng một cách.**
 
+**Có bài thực hành:** [p13_composite](../p13_composite/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
