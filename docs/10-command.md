@@ -4,6 +4,8 @@
 
 **Đóng gói một hành động thành object, để có thể lưu lại, xếp hàng, hoàn tác hay chạy sau.**
 
+**Có bài thực hành:** [p10_command](../p10_command/README.md)
+
 **Trong bài:** [Vấn đề](#vấn-đề) · [Ý tưởng](#ý-tưởng) · [Các vai](#các-vai) · [Ví dụ](#ví-dụ) · [Khi nào dùng](#khi-nào-dùng) · [Khi nào không nên dùng](#khi-nào-không-nên-dùng) · [Trong thực tế](#trong-thực-tế) · [Bài tập](#bài-tập)
 
 ## Vấn đề
